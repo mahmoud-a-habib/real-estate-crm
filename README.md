@@ -15,3 +15,12 @@ A production CRM for real-estate lead lifecycle management, used by 150+ user ac
 JavaScript · Supabase (PostgreSQL, Auth, Row Level Security) · n8n · Make.com · PWA
 
 > Production code and company data are private. This repository is a project showcase.
+
+## Screenshots
+
+Demo mode with fictional sample data.
+
+![Dashboard](screenshots/01-dashboard.png)
+![Sales pipeline](screenshots/02-sales-pipeline.png)
+![Deals and commissions](screenshots/03-deals-commissions.png)
+![Collection dashboard](screenshots/04-collection-dashboard.png)
