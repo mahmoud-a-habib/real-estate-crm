@@ -1,2 +1,17 @@
-# real-estate-crm
-Production real-estate CRM used by 150+ users, processing about 4,000 leads per month with automated capture and distribution
+# Real-Estate CRM
+
+A production CRM for real-estate lead lifecycle management, used by 150+ user accounts and processing about 4,000 leads per month.
+
+## What it does
+
+- Captures leads automatically from Facebook Lead Ads, Google Forms, and WhatsApp
+- Distributes leads round-robin by team, location, and project, with instant notifications
+- Manages the pipeline from new lead through contact, qualification, viewing, negotiation, and closing
+- Enforces role-based access for sales, operations, collection, management, and owner roles
+- Requires two-factor authentication for privileged accounts, with login security controls and daily backups
+
+## Tech
+
+JavaScript · Supabase (PostgreSQL, Auth, Row Level Security) · n8n · Make.com · PWA
+
+> Production code and company data are private. This repository is a project showcase.
